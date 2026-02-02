@@ -18,6 +18,13 @@
             <version>${project.version}</version>
         </dependency>
 
+        <!-- logging -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.32</version>
+        </dependency>
+
         <!-- JSON 직렬/역직렬화 공통 DTO에서 사용 -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>

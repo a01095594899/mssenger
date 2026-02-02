@@ -18,6 +18,13 @@
             <artifactId>jackson-databind</artifactId>
         </dependency>
 
+        <!-- logging -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.32</version>
+        </dependency>
+
         <!-- 테스트 -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
